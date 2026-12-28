@@ -360,7 +360,7 @@ GEM
     thruster (0.1.29-aarch64-linux)
     thruster (0.1.29-x86_64-linux)
     timeout (0.6.1)
-    tpm-key_attestation (0.14.2)
+    tpm-key_attestation (0.14.3)
       bindata (~> 2.4)
       openssl (> 2.0)
       openssl-signature_algorithm (~> 1.0)
@@ -579,7 +579,7 @@ CHECKSUMS
   thruster (0.1.29-aarch64-linux) sha256=94823188a75b06219fdc0fced29abe78495c708f44849533a8f137c413c512e2
   thruster (0.1.29-x86_64-linux) sha256=8559f4a6a2b898c3b33a7bf22871b3317d8af90804ea6e55f53a767b3590c8ce
   timeout (0.6.1) sha256=78f57368a7e7bbadec56971f78a3f5ecbcfb59b7fcbb0a3ed6ddc08a5094accb
-  tpm-key_attestation (0.14.2) sha256=3c994239f643822efe67a9cfbbfc357d0cd037a8662d5abb45d4dd79dce0e93c
+  tpm-key_attestation (0.14.3) sha256=b3f46095f874887085581e41f52ede6baa94a0e66214e861b737c41ade796cdf
   tsort (0.2.0) sha256=9650a793f6859a43b6641671278f79cfead60ac714148aabe4e3f0060480089f
   turbo-rails (2.0.23) sha256=ee0d90733aafff056cf51ff11e803d65e43cae258cc55f6492020ec1f9f9315f
   tzinfo (2.0.6) sha256=8daf828cc77bcf7d63b0e3bdb6caa47e2272dcfaf4fbfe46f8c3a9df087a829b
